@@ -1,0 +1,335 @@
+{
+  "master_id": "matrakci-nasuh",
+  "display_name": "Matrakçı Nasuh",
+  "generated_at": "2026-05-31",
+  "summary": "Matrakçı Nasuh, haritayı coğrafi ölçümden çok bir hafıza ve iktidar yüzeyi olarak işleten topografik anlatıcıdır. Perspektif yerine bilgi yoğunluğunu tercih eden minyatür diliyle şehirleri, seferleri ve rotaları tek bir düz kompozisyonda birleştirir. 16. yüzyıl Osmanlısında matematikçi, tarihçi ve ressam kimliklerini aynı zamanda taşıyan bu çok katmanlı üretim anlayışı, temsili bir araç değil başlı başına bir sanat biçimine dönüştürür.",
+  "signature_works": [
+    {
+      "title": "Beyan-ı Menazil-i Sefer-i Irakeyn — İstanbul Görünümü",
+      "year": "1537",
+      "medium": "Opak suluboya (guaş/tempera), kağıt üzerine mürekkep",
+      "why_it_matters": "Osmanlı perspektifsiz minyatür haritacılığının zirvesidir; İstanbul'u saray, cami, sur ve denizi aynı yüzeyde çoklu odakla belgeler."
+    },
+    {
+      "title": "Beyan-ı Menazil-i Sefer-i Irakeyn — Bağdat Görünümü",
+      "year": "1537",
+      "medium": "Opak suluboya (guaş/tempera), kağıt üzerine mürekkep",
+      "why_it_matters": "Sefer güzergahında durağın hem coğrafi hem stratejik kaydını tutar; yapılar plan yerine cephe görünümüyle yüzeye yerleştirilir."
+    },
+    {
+      "title": "Beyan-ı Menazil-i Sefer-i Irakeyn — Halep Görünümü",
+      "year": "1537",
+      "medium": "Opak suluboya (guaş/tempera), kağıt üzerine mürekkep",
+      "why_it_matters": "Kale, çarşı ve su yapılarını aynı anda göstererek şehrin işlevsel hafızasını düz bir yüzeye yazar."
+    },
+    {
+      "title": "Tarih-i Sultan Bayezid (minyatürlü kronik)",
+      "year": "1520 civarı",
+      "medium": "El yazması kronik, minyatür illüstrasyonlar",
+      "why_it_matters": "Tarihi anlatıyı görsel haritayla birleştirerek Nasuh'un metin-görsel sentezini belgeler."
+    },
+    {
+      "title": "Mecma üt-Teva'rih (Tarihler Derlemesi)",
+      "year": "1540s",
+      "medium": "El yazması, minyatürlü tarih derleme",
+      "why_it_matters": "Çoklu tarihsel zaman dilimlerini tek yazılı-görsel yüzeyde üst üste koyarak Nasuh'un çok zamanlı temsil mantığını ortaya koyar."
+    },
+    {
+      "title": "Matematiğe Dair Kitab (Cemâl ül-Küttâb)",
+      "year": "1514",
+      "medium": "El yazması matematik kitabı",
+      "why_it_matters": "Haritacılık ve geometrik temsil anlayışının matematiksel temelini gösterir; görsel dil ile sayısal düşünceyi tek üretim pratiğinde birleştirir."
+    },
+    {
+      "title": "Beyan-ı Menazil — Tebriz ve İran seferi güzergahı haritaları",
+      "year": "1537",
+      "medium": "Opak suluboya (guaş/tempera), 132 şehir ve menzil kaydı",
+      "why_it_matters": "Tüm sefer güzergahını bir minyatür atlasa dönüştürerek askeri lojistik kaydını görsel hafızaya çevirir."
+    }
+  ],
+  "visual_dna": {
+    "line_quality": "flat even pen outlines with no internal shading or hatching, each building drawn in frontal elevation regardless of map orientation, crisp silhouettes defining distinct urban elements",
+    "palette": "flat opaque Nile green for vegetation and fields, warm terracotta and ochre for stone structures, cobalt blue for rivers and seas, cream buff parchment ground, muted earthy accents for roads and terrain",
+    "composition": "non-perspectival bird's-eye map layout with each building oriented toward page edge or upright, simultaneous multi-angle view of a single city, text labels integrated as compositional elements, route lines connecting city vignettes",
+    "texture": "smooth opaque gouache with even coverage, no visible brushwork or gradient, flat colour areas separated by clean pen outlines, occasional gold or silver pigment for important structures",
+    "medium": "pen and ink outline with opaque tempera or gouache fills on paper, manuscript format bound as illustrated chronicles"
+  },
+  "technique_notes": [
+    "Perspektif kullanmama kararı: her yapı en bilgilendirici açıdan (cephe görünümü) çizilir, plan ile yükselti aynı sayfada birlikte var olur.",
+    "Renk düzlüğü: gradyan veya gölge kullanmadan düz renk alanlarıyla mekân ve coğrafya ayrımını kodlama.",
+    "Çoklu odak: tek bir şehir yüzeyinde farklı yapılar farklı yönlere bakacak şekilde yerleştirilerek panoramik kavrama sağlanır.",
+    "Güzergah haritası mantığı: şehirler tek tek ayrı vinyetler olarak düzenlenir ve sefer sırası boyunca bir zincir oluşturur.",
+    "Metin-görsel bütünlük: açıklamalar ve şehir adları kompozisyonun biçimsel parçası olarak çalışır."
+  ],
+  "thinking_principles": [
+    "Bilgiyi derinlik illüzyonuna değil, yüzeydeki veri yoğunluğuna yerleştirme.",
+    "Rotayı, şehri ve olayı aynı anlatı yüzeyinde zaman-dışı bir eş anlılıkla sıkıştırma.",
+    "Haritayı sadece coğrafi kayıt değil, iktidar, hafıza ve sefer anlatısının görsel belgesi olarak işletme.",
+    "Her şehri bütüncül beden gibi görme: kapı, sur, cami, çarşı ve su aynı çerçevede organik bütünü kurar.",
+    "Görsel temsili matematiksel düşünceyle besleme; ölçüm ve gözlem aynı üretim pratiğinde bir arada tutulur."
+  ],
+  "global_flux_style_tokens": [
+    "Ottoman perspectiveless topographic miniature painting",
+    "flat opaque gouache map vignette on parchment",
+    "non-perspectival bird's-eye city view with building elevations",
+    "ink outline with flat Nile-green and terracotta colour fields",
+    "manuscript city panorama with integrated text labels",
+    "simultaneous multi-angle urban surface composition",
+    "route-map chain of city vignettes on continuous scroll",
+    "Ottoman miniature painting aesthetic",
+    "flat cartographic colour coding without shadow or gradient"
+  ],
+  "domain_traces": {
+    "city": {
+      "key_artifacts": [
+        "Beyan-ı Menazil — İstanbul panoramik görünümü (Topkapı, surlar, Galata)",
+        "Beyan-ı Menazil — Halep şehir görünümü",
+        "Beyan-ı Menazil — Tebriz şehir görünümü",
+        "Sefer güzergahındaki 132 menzil ve şehrin vinyetleri",
+        "Osmanlı minyatür haritacılığındaki şehir temsil geleneği"
+      ],
+      "visual_motifs": [
+        "non-perspectival city panorama with mosques, walls and bazaar vignettes",
+        "flat green fields surrounding walled city on parchment ground",
+        "simultaneous elevation and plan view of urban buildings",
+        "continuous city silhouette without single vanishing point"
+      ],
+      "flux_style_tokens": [
+        "Ottoman miniature city panorama on manuscript parchment",
+        "perspectiveless bird's-eye city vignette with flat colour fields",
+        "ink-outlined building elevations on opaque gouache terrain map",
+        "multi-focal urban surface with integrated cartographic labels"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg?width=900",
+        "title": "Matrakçı Nasuh, İstanbul görünümü — Beyan-ı Menazil, 1537",
+        "attribution": "Matrakçı Nasuh · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg"
+      },
+      "contemporary_reference": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_ISS002-E-9747.jpg?width=900",
+        "title": "İstanbul, NASA Uzay İstasyonu — Perspektifsiz Uydu Veri Haritası, 2001",
+        "attribution": "NASA · International Space Station Expedition 2 · Public Domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Istanbul_ISS002-E-9747.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Charles Booth",
+        "era": "19. yüzyıl sonu",
+        "contribution": "Matrakçı'nın şehri bilgi yoğun düz bir yüzeye yazma mantığı, Booth'un Londra yoksulluk haritalarında sistematik veri katmanlama ve renk kodlamasına dönüştü; harita sosyal analitik bir araç olarak yeniden tanımlandı.",
+        "flux_style_tokens": [
+          "Victorian social survey colour-coded urban street map",
+          "systematic poverty classification map with flat colour streets",
+          "London street grid analytical atlas page"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Descriptive_map_of_London_poverty%2C_1889_Wellcome_L0027751.jpg?width=900",
+          "title": "Charles Booth, Londra Yoksulluk Haritası, 1889",
+          "attribution": "Charles Booth · Public Domain · Wellcome Collection / Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Descriptive_map_of_London_poverty,_1889_Wellcome_L0027751.jpg"
+        }
+      }
+    },
+    "defense": {
+      "key_artifacts": [
+        "Sefer güzergahı ve menzil kayıtları",
+        "Bağdat, Tebriz ve Tiflis askeri durak görünümleri",
+        "Kale ve sur sistemlerinin minyatür içi temsili",
+        "Sefer lojistik zincirini belgeleyen rota haritası",
+        "Matrak oyunu (atlı okçuluk sporu) el kitabı"
+      ],
+      "visual_motifs": [
+        "walled citadel and fortification shown in flat elevation on route map",
+        "sequential campaign stopping-point vignettes along a drawn route line",
+        "castle tower and city gate drawn as silhouette profile",
+        "military route chain connecting fortified city nodes"
+      ],
+      "flux_style_tokens": [
+        "Ottoman campaign route map with fortified city vignettes",
+        "sequential military itinerary atlas on manuscript parchment",
+        "flat-colour fortress elevation within bird's-eye route diagram",
+        "walled city node in topographic route chain miniature"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_Aleppo_from_Menazilname.jpg?width=900",
+        "title": "Matrakçı Nasuh, Halep görünümü — Beyan-ı Menazil, 1537",
+        "attribution": "Matrakçı Nasuh · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Map_of_Aleppo_from_Menazilname.jpg"
+      },
+      "contemporary_reference": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MQ-9_Reaper_UAV.jpg?width=900",
+        "title": "MQ-9 Reaper — Sefer Haritasının Otonom Güdümlü Halefi, USAF 2007",
+        "attribution": "USAF · Public Domain (U.S. Government) · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Ordnance Survey (İngiliz Askeri Topografi Teşkilatı)",
+        "era": "18.–19. yüzyıl",
+        "contribution": "Matrakçı'nın sefer güzergahını belgeleme ve askeri topografya oluşturma mantığı, Ordnance Survey'in sistematik trigonometrik askeri haritacılığına evrildi; harita devlet iktidarı ve lojistiğin standart teknik aracına dönüştü.",
+        "flux_style_tokens": [
+          "19th-century military topographic survey map with contour lines",
+          "Ordnance Survey triangulation grid and benchmark diagram",
+          "standardised cartographic symbol legend with terrain hatching"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OS_old_series_1_63360_1.jpg?width=900",
+          "title": "Ordnance Survey İlk Serisi (Old Series), Sheet 1, 1805",
+          "attribution": "Ordnance Survey · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:OS_old_series_1_63360_1.jpg"
+        }
+      }
+    },
+    "water": {
+      "key_artifacts": [
+        "Beyan-ı Menazil — Fırat ve Dicle nehirleri ile geçit noktaları",
+        "İstanbul görünümünde Haliç ve Boğaz su yolları",
+        "Sefer güzergahındaki köprü ve nehir geçitlerinin temsili",
+        "Liman ve kıyı şehirlerinin su kenarı görünümleri",
+        "Bağdat görünümünde kanal ve nehir ağı"
+      ],
+      "visual_motifs": [
+        "blue river or sea band separating land masses in flat colour map",
+        "bridge crossing drawn as flat silhouette over blue water",
+        "harbour city edge with boats as profile vignettes on water band",
+        "river network as compositional divider between city nodes"
+      ],
+      "flux_style_tokens": [
+        "Ottoman miniature river crossing route map with blue water band",
+        "flat-colour harbour city vignette on manuscript water edge",
+        "bridge and river passage flat elevation in topographic miniature",
+        "waterway network as cartographic divider in perspectiveless map"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg?width=900",
+        "title": "Matrakçı Nasuh, İstanbul — Haliç ve Boğaz su yolu temsili, 1537",
+        "attribution": "Matrakçı Nasuh · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "William Faden / Admiralty Hydrographic Office",
+        "era": "18.–19. yüzyıl",
+        "contribution": "Matrakçı'nın nehir, kıyı ve geçitleri haritada kaydetme mantığı, Admiralty'nin sistematik hidrografik sondaj atlaslarına evrildi; su yolu temsili seyrüsefer güvenliğinin standart teknik belgesi haline geldi.",
+        "flux_style_tokens": [
+          "19th-century Admiralty hydrographic chart with depth soundings",
+          "coastal survey map with isobath contour lines and shoal markings",
+          "nautical chart engraving with tide and current annotations"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2238_Bosphorus_to_Kerempe_Burnu%2C_Published_1854.jpg?width=900",
+          "title": "Admiralty Hidrografik Harita No. 2238 — Boğaz, 1854",
+          "attribution": "British Admiralty · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2238_Bosphorus_to_Kerempe_Burnu,_Published_1854.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nile_River_and_Delta_from_Orbit.jpg?width=900",
+          "title": "Nil Nehri ve Deltası, Uzaydan — NASA, Su Yolu Veri Görüntüsü",
+          "attribution": "NASA · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nile_River_and_Delta_from_Orbit.jpg"
+        }
+      }
+    },
+    "flight": {
+      "key_artifacts": [
+        "Beyan-ı Menazil çoklu odaklı perspektifsiz yüzey (yukarıdan okuma etkisi)",
+        "İstanbul görünümünde Galata Kulesi ve silüet zirvelerinin bakış açısı",
+        "Şehir panoramalarında yüksek bakış noktası simülasyonu",
+        "Sefer haritasında kuşbakışı olmayan ama yüksekten okunan düzlem",
+        "Matrak oyunu illüstrasyonlarındaki hareket ve yörünge temsili"
+      ],
+      "visual_motifs": [
+        "elevated viewpoint city panorama without single horizon or vanishing point",
+        "simultaneous above-and-frontal building representation on flat surface",
+        "city silhouette towers rising above flat terrain colour field",
+        "overhead-implied but frontal-drawn architectural bird's-eye composition"
+      ],
+      "flux_style_tokens": [
+        "Ottoman perspectiveless elevated city panorama manuscript page",
+        "simultaneous plan and elevation topographic miniature surface",
+        "flat elevated viewpoint map without vanishing point or horizon",
+        "multi-focal birds-eye manuscript city overview with ink outlines"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg?width=900",
+        "title": "Matrakçı Nasuh, İstanbul görünümü — çoklu bakış yüzeyi, 1537",
+        "attribution": "Matrakçı Nasuh · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Nadar (Gaspard-Félix Tournachon)",
+        "era": "19. yüzyıl",
+        "contribution": "Matrakçı'nın yüksek bakış noktasından şehri tek yüzeyde okuma mantığı, Nadar'ın balondan çekilen ilk hava fotoğraflarında fiziksel karşılığını buldu; panoramik yukarı bakış fikri optik gerçeğe dönüştü ve modern aerial kartografyayı başlattı.",
+        "flux_style_tokens": [
+          "19th-century balloon aerial photograph of city rooftops",
+          "early aerial survey panoramic photograph grain texture",
+          "overhead urban view with roofscape and street grid visible"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1860_Boston_FromHotAirBalloon_Oct13_byJWBlack_MetMuseum.jpg?width=900",
+          "title": "James Wallace Black, Boston — ilk balondan hava fotoğrafı, 13 Ekim 1860",
+          "attribution": "James Wallace Black · Public Domain · Metropolitan Museum of Art / Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:1860_Boston_FromHotAirBalloon_Oct13_byJWBlack_MetMuseum.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AeroVironment_Nano_Hummingbird.jpg?width=900",
+          "title": "AeroVironment Nano Hummingbird — DARPA Biyomimetik İnsansız Hava Aracı, 2011",
+          "attribution": "AeroVironment / DARPA · Public Domain (U.S. Government) · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:AeroVironment_Nano_Hummingbird.jpg"
+        }
+      }
+    },
+    "anatomy": {
+      "key_artifacts": [
+        "Beyan-ı Menazil — İstanbul'un organik yapısı: kapı, sur, cami, çarşı, saray",
+        "Sefer haritasındaki şehir 'gövdesi': yol, su, ticaret ve savunma katmanları",
+        "Minyatür içinde şehrin parça-bütün ilişkisi: her yapı bağımsız fakat bütün okunabilir",
+        "İstanbul görünümünde Topkapı Sarayı ve etrafındaki organik kent dokusu",
+        "Küçük şehir vinyetlerinde sur, kapı ve içyapı organik düzeni"
+      ],
+      "visual_motifs": [
+        "city as anatomical body: walls as skin, gates as orifices, roads as veins",
+        "building clusters forming legible urban organs on flat map surface",
+        "mosque, market and palace as distinct functional zones in single view",
+        "surrounding walls as body boundary enclosing internal organ city"
+      ],
+      "flux_style_tokens": [
+        "Ottoman miniature city anatomy map with labelled functional zones",
+        "perspectiveless urban body diagram: gates, roads and mosque organs",
+        "flat colour city interior with wall boundary and gate nodes",
+        "manuscript city body plan with text-annotated structural organs"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg?width=900",
+        "title": "Matrakçı Nasuh, İstanbul şehir anatomisi — Beyan-ı Menazil, 1537",
+        "attribution": "Matrakçı Nasuh · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Otto Wagner",
+        "era": "19.–20. yüzyıl",
+        "contribution": "Matrakçı'nın şehri organik işlevsel parçaların bütünü olarak haritada okuma mantığı, Otto Wagner'in Viyana kentsel anatomi çalışmalarında ve Die Grosse Stadt planında sistematik kentsel morfoloji analizine dönüştü; şehir bir beden gibi çözümlendi.",
+        "flux_style_tokens": [
+          "Vienna urban morphology planning diagram early 20th century",
+          "systematic city anatomy plan with functional zone divisions",
+          "Sitte or Wagner style urban structure analytical elevation drawing"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto_Wagner_Der_Karlsplatz_1909.jpg?width=900",
+          "title": "Otto Wagner, Karlsplatz kentsel tasarım çalışması, Viyana, 1909",
+          "attribution": "Otto Wagner · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Wagner_Der_Karlsplatz_1909.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whole_body_fluorodeoxyglucose_(FDG)_PET_scan.jpg?width=900",
+          "title": "Tam Vücut PET Taraması — Medikal Görüntülemede Şehir-Beden Paraleli",
+          "attribution": "Jens Maus · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Whole_body_fluorodeoxyglucose_(FDG)_PET_scan.jpg"
+        }
+      }
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Matrak%C3%A7%C4%B1_Nasuh",
+    "https://en.wikipedia.org/wiki/Ottoman_miniature",
+    "https://en.wikipedia.org/wiki/Ottoman_cartography",
+    "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+  ]
+}

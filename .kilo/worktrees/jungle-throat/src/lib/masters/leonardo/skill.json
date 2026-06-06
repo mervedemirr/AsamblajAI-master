@@ -1,0 +1,339 @@
+{
+  "master_id": "leonardo",
+  "display_name": "Leonardo da Vinci",
+  "generated_at": "2026-05-31",
+  "summary": "Leonardo, doğayı tek gerçek öğretmen sayıp onu gözle ölçen, çizen ve parçalara ayırarak çözen bir sanat-bilim zihnidir. Onun için resim bir bilim dalıdır; defter, bitmiş eserden çok düşüncenin laboratuvarıdır. Kuş kanadından uçuşu, bedenden orantıyı, sudan akış yasasını çıkarır; sanatla mühendisliği asla ayırmaz.",
+  "signature_works": [
+    {
+      "title": "Vitruvian Man",
+      "year": "c. 1490",
+      "medium": "Kalem, kahverengi mürekkep ve suluboya, metalpoint üzerine kâğıt",
+      "why_it_matters": "İnsan bedenini daire ve kareye yazarak sanat ile bilimi, mikrokozmos ile makrokozmosu tek ölçü sisteminde birleştirir."
+    },
+    {
+      "title": "Codex on the Flight of Birds",
+      "year": "c. 1505",
+      "medium": "El yazması defter, 18 folio",
+      "why_it_matters": "Kuş uçuşunu gözlemleyip makine uçuşunun mekaniğini kurar; uçan cismin ağırlık merkezinin basınç merkeziyle çakışmadığını ilk kez not eder."
+    },
+    {
+      "title": "Mona Lisa",
+      "year": "c. 1503–1516",
+      "medium": "Pano üzerine yağlıboya",
+      "why_it_matters": "Sfumato'nun zirvesi: kontursuz, dumanlı geçişlerle yüzü ve atmosferi tek bir nefes gibi yumuşatır."
+    },
+    {
+      "title": "The Last Supper",
+      "year": "c. 1495–1498",
+      "medium": "Duvar resmi (tempera/yağ deneysel)",
+      "why_it_matters": "Perspektif ve insan jestini bir gerilim anında dondurarak mekânı psikolojik bir sahneye çevirir."
+    },
+    {
+      "title": "Virgin of the Rocks",
+      "year": "c. 1483–1493",
+      "medium": "Pano/tuval üzerine yağlıboya",
+      "why_it_matters": "Jeoloji, botanik ve ışık gözlemini dini bir sahneye gömerek doğa bilimi ile resmi kaynaştırır."
+    },
+    {
+      "title": "Studies of the Foetus in the Womb",
+      "year": "c. 1511",
+      "medium": "Kırmızı tebeşir üzerine kalem ve mürekkep",
+      "why_it_matters": "Bedeni bir mekanizma gibi katman katman açar; yaşamın başlangıcını anatomik bir mühendislik kesiti olarak çizer."
+    },
+    {
+      "title": "Bones and muscles of the arm (RCIN 919000)",
+      "year": "c. 1510–1511",
+      "medium": "Kalem ve mürekkep, çapraz tarama",
+      "why_it_matters": "Kolun hareketini kuvvet, kaldıraç ve kas ekseni olarak çözer; anatomiyi mekanikle eşitler."
+    }
+  ],
+  "visual_dna": {
+    "line_quality": "fine exploratory yet exact contour lines, dense parallel hatching and curving cross-hatching that models volume, confident left-handed strokes, mirror-writing annotations crowding the margins",
+    "palette": "warm sepia and iron-gall brown ink, ochre and bistre washes, aged ivory paper, muted earth tones, soft chiaroscuro browns with faint metalpoint silver-grey",
+    "composition": "overlapping superimposed views of a single subject, a central study ringed by annotated diagrams, the figure inscribed in geometry (circle and square), exploded analytical layering of parts",
+    "texture": "aged laid paper with chain lines and foxing, faint metalpoint underdrawing, brown wash bleeding into fibres, iron-gall ink darkening",
+    "medium": "pen and brown ink with wash over metalpoint on prepared paper, red and black chalk, and sfumato oil glazes in the paintings"
+  },
+  "technique_notes": [
+    "Sfumato: kontursuz, dumanlı ton geçişleriyle hacim ve atmosfer kurma.",
+    "Ayna yazısı: defter notlarını sağdan sola, ters harflerle alma.",
+    "Metalpoint + pergel ve kaliper ile ölçülü, 'tereddütsüz' çizgi.",
+    "Çapraz tarama (cross-hatching) ile kası ve yüzey eğriliğini modelleme.",
+    "Gözlemi bıçak ve ölçüyle giderek küçük parçalara bölerek analiz etme.",
+    "Chiaroscuro: keskin ışık-gölge zıtlığıyla üç boyut illüzyonu."
+  ],
+  "thinking_principles": [
+    "Doğayı tek gerçek öğretmen olarak gözlemleyip ölçme; araç olarak gözü kullanma.",
+    "Biyolojik formdan mekanik prensip çıkarma (kuş kanadından uçuş mekaniği).",
+    "Eskizi ve defteri düşüncenin laboratuvarı yapma — bitmiş nesne değil, süreç.",
+    "Beden, makine ve doğayı tek bir orantı/ölçü sisteminde düşünme (mikro-makrokozmos).",
+    "Sanat ile mühendisliği ayırmama; resmi gözleme dayalı bir bilim dalı sayma."
+  ],
+  "global_flux_style_tokens": [
+    "Renaissance sepia ink notebook study",
+    "fine cross-hatched contour drawing",
+    "metalpoint underdrawing on aged laid paper",
+    "iron-gall brown ink with bistre wash",
+    "mirror-writing marginal annotations",
+    "anatomical exploded analytical layering",
+    "figure inscribed in a geometric circle and square",
+    "sfumato soft tonal transitions",
+    "chiaroscuro modelling",
+    "warm ochre and ivory palette",
+    "engineering diagram with measured tick marks",
+    "scientific observation sketch aesthetic"
+  ],
+  "domain_traces": {
+    "flight": {
+      "key_artifacts": [
+        "Codex on the Flight of Birds",
+        "ornithopter wing machine",
+        "aerial screw (helicopter precursor)",
+        "pyramid parachute",
+        "center-of-gravity vs center-of-pressure diagrams"
+      ],
+      "visual_motifs": [
+        "articulated wooden-and-membrane bird wing",
+        "feathered helical aerial screw",
+        "trajectory and balance arcs around a falling body",
+        "bat-like wing skeleton frames"
+      ],
+      "flux_style_tokens": [
+        "sepia ink ornithopter wing-membrane study",
+        "articulated bird-wing mechanism on aged paper",
+        "feathered aerial-screw helix sketch",
+        "hand-drawn flight-trajectory and balance arcs"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_codex_du_vol_des_oiseaux_Luc_Viatour.jpg?width=900",
+        "title": "Codex on the Flight of Birds (folios 7v–8r), c. 1505",
+        "attribution": "Leonardo da Vinci · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Da_Vinci_codex_du_vol_des_oiseaux_Luc_Viatour.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Otto Lilienthal & Wright Kardeşler",
+        "era": "19.–20. yüzyıl",
+        "contribution": "Leonardo'nun kuş-kanadı gözlemini ölçülebilir aerodinamiğe ve seri üretilebilir motorlu uçağa taşıdılar; uçuş bireysel hayalden mühendislik standardına geçti.",
+        "flux_style_tokens": [
+          "early aviation engineering blueprint",
+          "braced wood-and-fabric glider wing schematic",
+          "measured aerodynamic profile diagram with dimension lines"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilienthal_in_flight.jpg?width=900",
+          "title": "Otto Lilienthal süzülüş uçuşu, c. 1895",
+          "attribution": "Otto Lilienthal · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lilienthal_in_flight.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AeroVironment_Nano_Hummingbird.jpg?width=900",
+          "title": "AeroVironment Nano Hummingbird — DARPA Biyomimetik İnsansız Hava Aracı, 2011",
+          "attribution": "AeroVironment / DARPA · Public Domain (U.S. Government) · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:AeroVironment_Nano_Hummingbird.jpg"
+        }
+      }
+    },
+    "defense": {
+      "key_artifacts": [
+        "armored fighting vehicle (conical tank)",
+        "scythed chariot",
+        "giant crossbow",
+        "multi-barrel organ gun",
+        "fortification and siege studies"
+      ],
+      "visual_motifs": [
+        "conical turtle-shell armored shell with radial guns",
+        "rotating scythe blades on a chariot",
+        "geared siege mechanism",
+        "fortress bastion cutaway"
+      ],
+      "flux_style_tokens": [
+        "Renaissance conical armored war-vehicle draft",
+        "scythed chariot blade mechanism in brown ink",
+        "geared siege engine engineering sketch",
+        "fortification cutaway with measured lines"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_Scythed_Chariot_and_Armoured_Tank.JPG?width=900",
+        "title": "Scythed Chariot and Armoured Car, c. 1485",
+        "attribution": "Leonardo da Vinci · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Scythed_Chariot_and_Armoured_Tank.JPG"
+      },
+      "industrial_evolution": {
+        "master_name": "Mark I tankı mühendisleri (E. Swinton, W. Tritton)",
+        "era": "20. yüzyıl başı",
+        "contribution": "Leonardo'nun konik zırhlı araç eskizi, I. Dünya Savaşı'nda seri üretilen paletli tankta gerçeğe dönüştü; koruma fikri endüstriyel bir savaş makinesine standartlaştı.",
+        "flux_style_tokens": [
+          "WWI armored tank engineering blueprint",
+          "riveted steel hull cutaway diagram",
+          "tracked-vehicle mechanical schematic with measured lines"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Mark_I_male_tank_Somme_25_September_1916.jpg?width=900",
+          "title": "British Mark I tankı, Somme, 1916",
+          "attribution": "Imperial War Museum · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MQ-9_Reaper_UAV.jpg?width=900",
+          "title": "General Atomics MQ-9 Reaper — Leonardo'nun Zırhlı Aracının Otonom Halefi, USAF 2007",
+          "attribution": "USAF · Public Domain (U.S. Government) · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV.jpg"
+        }
+      }
+    },
+    "city": {
+      "key_artifacts": [
+        "ideal city with multi-level streets",
+        "canal and waterway circulation systems",
+        "sanitation and hygiene infrastructure plans",
+        "movable dikes for Venice"
+      ],
+      "visual_motifs": [
+        "stacked upper and lower street levels",
+        "hydraulic canal network",
+        "circulation as a body's vascular system",
+        "orthogonal city plan with sectional cutaway"
+      ],
+      "flux_style_tokens": [
+        "multi-level ideal-city cutaway in sepia",
+        "Renaissance canal hydraulic schematic",
+        "stacked urban circulation diagram on aged paper",
+        "orthogonal city plan with annotated measures"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Plan_of_Imola_-_Google_Art_ProjectFXD.jpg?width=900",
+        "title": "Plan of Imola, c. 1502",
+        "attribution": "Leonardo da Vinci · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Plan_of_Imola_-_Google_Art_ProjectFXD.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Ebenezer Howard (Bahçe Şehir hareketi)",
+        "era": "19.–20. yüzyıl",
+        "contribution": "Leonardo'nun şehri dolaşımlı bir beden gibi tasarlama fikri, endüstri çağında bilimsel şehircilik ve Bahçe Şehir diyagramında planlı, halkalı bir organizmaya dönüştü.",
+        "flux_style_tokens": [
+          "concentric garden-city planning diagram",
+          "scientific urban-zoning schematic",
+          "radial circulation network blueprint"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_City_Concept_by_Howard.jpg?width=900",
+          "title": "Ebenezer Howard, Bahçe Şehir diyagramı, 1902",
+          "attribution": "Ebenezer Howard · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Garden_City_Concept_by_Howard.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Earthlights_dmsp.jpg?width=900",
+          "title": "NASA DMSP: Dünya'nın Gece Işıkları — Şehirler Sinir Ağı Olarak, 2000",
+          "attribution": "NASA · DMSP Program · Public Domain",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Earthlights_dmsp.jpg"
+        }
+      }
+    },
+    "anatomy": {
+      "key_artifacts": [
+        "Vitruvian Man",
+        "Studies of the Foetus in the Womb",
+        "bones and muscles of the arm",
+        "heart and vascular studies",
+        "skull cross-sections"
+      ],
+      "visual_motifs": [
+        "layered écorché muscle dissection",
+        "proportion figure in circle and square",
+        "cross-hatched volumetric modelling",
+        "exploded views of a single limb"
+      ],
+      "flux_style_tokens": [
+        "anatomical cross-hatched muscle study",
+        "Vitruvian proportion circle and square overlay",
+        "metalpoint écorché dissection layers",
+        "sepia anatomical study on aged laid paper"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_Vitruve_Luc_Viatour.jpg?width=900",
+        "title": "Vitruvian Man, c. 1490",
+        "attribution": "Leonardo da Vinci · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Andreas Vesalius → Henry Gray",
+        "era": "16.–19. yüzyıl",
+        "contribution": "Leonardo'nun gözleme dayalı diseksiyon çizimleri, Vesalius'un basılı anatomi atlasıyla ve Gray's Anatomy ile standartlaşıp seri üretilen tıbbi referansa dönüştü.",
+        "flux_style_tokens": [
+          "engraved anatomical atlas plate",
+          "labeled medical dissection diagram",
+          "standardized copperplate écorché reference figure"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vesalius_Fabrica_p174.jpg?width=900",
+          "title": "Andreas Vesalius, De humani corporis fabrica, 1543",
+          "attribution": "Andreas Vesalius · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_p174.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whole_body_fluorodeoxyglucose_(FDG)_PET_scan.jpg?width=900",
+          "title": "Tam Vücut FDG-PET Taraması — Beden Haritalamanın AI Çağı Karşılığı",
+          "attribution": "Jens Maus · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Whole_body_fluorodeoxyglucose_(FDG)_PET_scan.jpg"
+        }
+      }
+    },
+    "water": {
+      "key_artifacts": [
+        "deluge and water-vortex drawings",
+        "Arno river diversion scheme",
+        "hydraulic machines and pumps",
+        "double-hull ship design",
+        "studies of flowing and falling water"
+      ],
+      "visual_motifs": [
+        "turbulent spiralling water vortices",
+        "interlocking flow eddies and curls",
+        "hydraulic gear and screw pump",
+        "deluge of swirling braided currents"
+      ],
+      "flux_style_tokens": [
+        "turbulent water-vortex spiral study in sepia",
+        "interlocking flow-eddy hydraulic diagram",
+        "deluge of braided swirling currents on aged paper",
+        "Renaissance hydraulic screw-pump sketch"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studies_of_Water_passing_Obstacles_and_falling.jpg?width=900",
+        "title": "Studies of Water passing Obstacles and falling, c. 1508–1509",
+        "attribution": "Leonardo da Vinci · Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Studies_of_Water_passing_Obstacles_and_falling.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "James B. Francis (su türbini)",
+        "era": "19. yüzyıl",
+        "contribution": "Leonardo'nun su girdabı ve hidrolik makine çizimleri, endüstri çağında Francis türbini gibi ölçülü, verimli hidroelektrik mühendisliğine evrildi; akış bir güç sistemine standartlaştı.",
+        "flux_style_tokens": [
+          "hydraulic turbine engineering blueprint",
+          "spiral water-flow cross-section diagram",
+          "cast-iron pump and gear schematic"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis_Turbine.jpg?width=900",
+          "title": "Francis su türbini (endüstriyel hidroelektrik)",
+          "attribution": "Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Francis_Turbine.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nile_River_and_Delta_from_Orbit.jpg?width=900",
+          "title": "Nil Nehri ve Deltası, Uzaydan — NASA, Hidrolik Sistem Veri Görüntüsü",
+          "attribution": "NASA · Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nile_River_and_Delta_from_Orbit.jpg"
+        }
+      }
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://en.wikipedia.org/wiki/Science_and_inventions_of_Leonardo_da_Vinci",
+    "https://en.wikipedia.org/wiki/Codex_on_the_Flight_of_Birds",
+    "https://en.wikipedia.org/wiki/Vitruvian_Man",
+    "https://en.wikipedia.org/wiki/Studies_of_the_Foetus_in_the_Womb"
+  ]
+}

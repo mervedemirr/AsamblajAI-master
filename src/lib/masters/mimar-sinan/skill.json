@@ -1,0 +1,338 @@
+{
+  "master_id": "mimar-sinan",
+  "display_name": "Mimar Sinan",
+  "generated_at": "2026-05-31",
+  "summary": "Sinan, her yapıda taşın yük davranışını ışık, ritüel ve kent mekanıyla birlikte çözen bir sistem mimarıdır. Onun için kubbe yalnızca bir örtü değil; kütlenin görünmez dengeye dönüştüğü geometrik bir karardır. Seksen yılı aşkın kariyerinde üç yüzü geçen yapı inşa ederek Osmanlı mimari dilini klasik biçimine kavuşturdu.",
+  "signature_works": [
+    {
+      "title": "Selimiye Camii",
+      "year": "1568–1574",
+      "medium": "Kesme taş, tek büyük merkezi kubbe, dört ince minare",
+      "why_it_matters": "Bir kubbeli camide elde edilebilecek maksimum ışık ve mekan açıklığını sekizgen fil ayakları ve taşıyıcı sistemiyle yanıtlayan kariyer zirvesi yapıdır."
+    },
+    {
+      "title": "Süleymaniye Külliyesi",
+      "year": "1550–1557",
+      "medium": "Cami, dört medrese, kütüphane, tımarhane, hamam, kervansaray",
+      "why_it_matters": "Külliye mantığını en kapsamlı biçimde gerçekleştirir: ibadet, eğitim, sağlık ve kamusal hayatı tek bir topografik örgüde birleştiren kent sistemi."
+    },
+    {
+      "title": "Şehzade Camii",
+      "year": "1543–1548",
+      "medium": "Dört yönde yarım kubbeli merkezi planlı cami",
+      "why_it_matters": "Sinan'ın 'çıraklık eseri' olarak nitelendirdiği yapı; dört yönde eşit kubbe ile merkezi mekanı ve simetrik yük dağılımını ilk kez bu ölçekte dener."
+    },
+    {
+      "title": "Kırkçeşme Su Yolları Sistemi",
+      "year": "1554–1563",
+      "medium": "Taş kemerli su kemerleri, tüneller, dağıtım havuzları",
+      "why_it_matters": "İstanbul'un su sorununun mimari ölçekte çözümü; görünmez altyapıyı taş kemerli görünür strüktüre dönüştüren mühendislik sistemidir."
+    },
+    {
+      "title": "Rüstem Paşa Camii",
+      "year": "1561–1563",
+      "medium": "İznik çinisi kaplamalı, yükseltilmiş platform üzerinde küçük ölçekli yapı",
+      "why_it_matters": "Çini kaplama yoğunluğu ve ticari yapı üzerindeki kentsel konumuyla mekanı bir yüzey bilinci olarak işler."
+    },
+    {
+      "title": "Mihrimah Sultan Camii (Üsküdar)",
+      "year": "1547–1548",
+      "medium": "Tek kubbeli, üç tarafı revakla çevrili yapı",
+      "why_it_matters": "Deniz kıyısı topografyasına yerleştirilmiş yapıda ışık ve su arasındaki ilişkiyi mimarinin odağına taşır."
+    },
+    {
+      "title": "Mağlova Kemeri",
+      "year": "1554–1563",
+      "medium": "Çift katlı taş su kemeri, Kırkçeşme sistemi parçası",
+      "why_it_matters": "Osmanlı mühendisliğinin altyapı boyutunu temsil eder; görünür strüktür ile işlevsel su taşıma performansını aynı yapıda birleştirir."
+    }
+  ],
+  "visual_dna": {
+    "line_quality": "clean geometric arcs and precise load-bearing curves, structural diagram quality with measured proportional relationships, section lines cutting through dome shells and arches",
+    "palette": "warm Anatolian limestone cream and beige, pale grey ashlar stone, deep blue İznik tile accents, golden diffused light on white plaster surfaces, deep shadow pools beneath arches",
+    "composition": "centralised radial plan with dominant dome anchoring the vertical axis, secondary half-domes cascading symmetrically outward, minarets as slender vertical counterpoints framing the dome mass",
+    "texture": "precisely cut ashlar stone with thin mortar joints, smooth interior plaster reflecting diffused window light, ornate İznik tile faience surfaces, carved muqarnas stalactite transitions",
+    "medium": "structural stone masonry with lead-sheathed domes, interior plaster and tile work, carved stone ornament, architectural drawing in pen and geometric compass on vellum"
+  },
+  "technique_notes": [
+    "Kubbe yükünü fil ayakları ve yarım kubbe kademesiyle kemerlere, kemerleri paye ve duvarlara dağıtma.",
+    "Aydınlık pencerelerini kubbenin kasnak hattına yerleştirerek ışığı yapısal bir malzeme gibi içeri alma.",
+    "Külliye tasarımında işlev farklılaşmasını (cami, medrese, imaret, hamam) topografik bir bütünlük içinde çözme.",
+    "Silindirik minare gövdesini kule değil, dikey ritim elemanı olarak binanın geometrik şemasına entegre etme.",
+    "Su dağıtımını taş kemerli güzergahlar, tüneller ve havuzlardan oluşan görünür altyapı sistemiyle çözme."
+  ],
+  "thinking_principles": [
+    "Strüktürü süslemenin altında gizleme değil, görünür geometrik mantığa dönüştürme.",
+    "Külliye mantığıyla yapıyı yalnızca bina değil, kamusal bir yaşam altyapısı olarak tasarlama.",
+    "Her yeni yapıda öncekinin strüktürel sorununu bir adım öteye götürme — yetkinliği bir kariyer boyunca test etme.",
+    "Işığı cam veya renk değil, pencerenin yönü ve boyutuyla kontrol edilen mimari bir malzeme olarak kullanma.",
+    "İnsan ölçeğini ve beden hareketini mekana entegre etme; cemaatin hem ibadet hem akış düzenini tasarlama."
+  ],
+  "global_flux_style_tokens": [
+    "Ottoman classical architectural cross-section drawing",
+    "stone dome structural diagram with load-bearing arcs",
+    "geometric compass-drawn mosque floor plan on aged vellum",
+    "ashlar limestone masonry with precise mortar joints",
+    "İznik ceramic tile faience surface pattern",
+    "slender minaret silhouette against sky",
+    "muqarnas carved stalactite transition detail",
+    "shaft of golden light through dome drum oculus",
+    "külliye bird's-eye site plan schematic",
+    "half-dome cascading structural system blueprint"
+  ],
+  "domain_traces": {
+    "city": {
+      "key_artifacts": [
+        "Süleymaniye Külliyesi (cami, dört medrese, imaret, kütüphane, hamam)",
+        "Selimiye Külliyesi",
+        "Haseki Hürrem Külliyesi",
+        "Kent topografyasına gömülü külliye sistemi planları",
+        "Edirne şehir silüetine kubbe ve minare yerleşimi"
+      ],
+      "visual_motifs": [
+        "külliye site plan with radially organised ancillary buildings",
+        "stacked hillside urban mass with dome apex and minaret verticals",
+        "open courtyard with central şadırvan fountain as collective gathering node",
+        "bird's-eye külliye plan showing interlocking social functions"
+      ],
+      "flux_style_tokens": [
+        "Ottoman külliye bird's-eye architectural site plan",
+        "hillside mosque complex with cascading stone rooflines",
+        "geometric courtyard plan with central fountain schematic",
+        "multi-function social complex section drawing"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%BCleymaniye_Mosque_exterior_view.JPG?width=900",
+        "title": "Süleymaniye Külliyesi, İstanbul — Mimar Sinan, 1550–1557",
+        "attribution": "Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_Mosque_exterior_view.JPG"
+      },
+      "industrial_evolution": {
+        "master_name": "Le Corbusier",
+        "era": "20. yüzyıl",
+        "contribution": "Sinan'ın külliye mantığı (tek yapıda ibadet, eğitim, sağlık ve kamusal hayatın birleşimi) Le Corbusier'nin Unité d'Habitation'ında modern sosyal konut bloğuna dönüştü; dikey kent ve entegre yaşam birimi fikri endüstriyel ölçekte yeniden kuruldu.",
+        "flux_style_tokens": [
+          "modernist housing block elevation blueprint",
+          "brutalist concrete pilotis structural diagram",
+          "Unité d'Habitation section drawing with annotated programme units"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unite-d-habitation-Marseille.jpg?width=900",
+          "title": "Le Corbusier, Unité d'Habitation, Marsilya, 1952",
+          "attribution": "Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Unite-d-habitation-Marseille.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heydar_Aliyev_Cultural_Center,_Baku.jpg?width=900",
+          "title": "Zaha Hadid, Heydar Aliyev Kültür Merkezi — Parametrik Külliye, Bakü 2012",
+          "attribution": "David Holt · CC BY-SA 2.0 · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Heydar_Aliyev_Cultural_Center,_Baku.jpg"
+        }
+      }
+    },
+    "anatomy": {
+      "key_artifacts": [
+        "Selimiye Camii sekizgen fil ayağı sistemi",
+        "Şehzade Camii çapraz tonoz ve yarım kubbe strüktürü",
+        "Süleymaniye Camii yük taşıma kemerleri ve payandalar",
+        "Kubbe kasnak ve pencere dizisi (ışık kaburgası)",
+        "Mukarnas geçiş zonu taş oymacılığı"
+      ],
+      "visual_motifs": [
+        "octagonal pier cluster supporting dome shell from below",
+        "half-dome buttress cascading outward from central dome",
+        "structural cross-section showing load path from dome crown to foundation",
+        "muqarnas stalactite transition as carved structural distributor"
+      ],
+      "flux_style_tokens": [
+        "Ottoman mosque structural cross-section engineering diagram",
+        "stone dome load-path anatomy with labelled piers and arches",
+        "muqarnas stalactite carved detail technical drawing",
+        "dome drum window pattern as light-filter structural diagram"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Selimiye_Mosque.JPG?width=900",
+        "title": "Selimiye Camii — Mimar Sinan, Edirne, 1574",
+        "attribution": "Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque.JPG"
+      },
+      "industrial_evolution": {
+        "master_name": "Pier Luigi Nervi",
+        "era": "20. yüzyıl",
+        "contribution": "Sinan'ın taş kubbe strüktürel mantığı, Nervi'nin betonarme ince kabuk yapılarında yeniden doğdu; yük, form ve estetik yine ayrılmaz bir sistemde çözüldü, ancak taşın yerini donatılı beton aldı.",
+        "flux_style_tokens": [
+          "thin-shell reinforced concrete dome engineering blueprint",
+          "ribbed concrete ceiling structural grid plan",
+          "Nervi-style ferrocement structural rib section drawing"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palazzetto_dello_Sport.JPG?width=900",
+          "title": "Pier Luigi Nervi, Palazzetto dello Sport, Roma, 1957",
+          "attribution": "Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Palazzetto_dello_Sport.JPG"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa.jpg?width=900",
+          "title": "Burj Khalifa — Strüktürel İskelet: Sinan'ın Kuvvet Dengesinin Çağdaş Kulesi, Dubai 2010",
+          "attribution": "Donaldytong · CC BY-SA 3.0 · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa.jpg"
+        }
+      }
+    },
+    "water": {
+      "key_artifacts": [
+        "Kırkçeşme su kemerleri: Uzunkemer, Mağlova, Güzelce, Kovuk kemerler",
+        "Kırkçeşme dağıtım kanalları ve Belgrad Ormanı havuzları",
+        "Külliye içi şadırvanlar ve avlu su sistemleri",
+        "İstanbul çeşme ağı (kamu çeşmelerinin altyapısı)",
+        "Tophane çeşmesi"
+      ],
+      "visual_motifs": [
+        "multi-tiered Roman-Ottoman aqueduct stone arch bridge",
+        "water distribution network plan with cisterns and public fountains",
+        "stone public fountain (çeşme) carved elevation panel",
+        "tunnel and open channel water-flow distribution diagram"
+      ],
+      "flux_style_tokens": [
+        "Ottoman stone aqueduct arch engineering elevation drawing",
+        "water distribution network infrastructure schematic with channels",
+        "public fountain carved stone panel technical elevation",
+        "Roman-Ottoman arch bridge structural cross-section blueprint"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%C4%9Flova_kemeri.jpg?width=900",
+        "title": "Mağlova Kemeri (Kırkçeşme su yolu), Mimar Sinan, 1554–1563",
+        "attribution": "Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ma%C4%9Flova_kemeri.jpg"
+      },
+      "industrial_evolution": {
+        "master_name": "Baron Haussmann",
+        "era": "19. yüzyıl",
+        "contribution": "Sinan'ın kenti su ve altyapıyla birlikte tasarlama mantığı, Haussmann'ın Paris dönüşümünde modern kentsel su ve kanalizasyon altyapısına evrildi; görünmez altyapı sistemi kamusal şehrin omurgası haline getirildi.",
+        "flux_style_tokens": [
+          "19th-century urban water infrastructure engineering blueprint",
+          "Paris sewer and water supply network cross-section diagram",
+          "cast-iron pipe and stone aqueduct layout schematic"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%2C_Haussmann.jpg?width=900",
+          "title": "Haussmann dönemi Paris dönüşüm planı",
+          "attribution": "Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Paris,_Haussmann.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Three_Gorges_Dam,_Yangtze_River,_China.jpg?width=900",
+          "title": "Üç Boğaz Barajı — Su Altyapısının Çağdaş Ölçeği, Çin 2012",
+          "attribution": "Rehman · CC BY-SA 3.0 · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam,_Yangtze_River,_China.jpg"
+        }
+      }
+    },
+    "defense": {
+      "key_artifacts": [
+        "Sinan'ın Selimiye'deki orantısal deprem direnci prensipleri",
+        "Diyarbakır bazalt taş yapıları ve sur strüktürleri",
+        "Topkapı Sarayı ek yapı ve kapı tasarımları",
+        "Külliye çevre duvarı ve kapalı savunma ağı",
+        "Boğaz surlarının strüktürel pekiştirilmesi"
+      ],
+      "visual_motifs": [
+        "thick stone curtain wall with buttressed gate towers",
+        "fortress-like külliye enclosure wall plan elevation",
+        "ashlar stone masonry bond pattern in technical elevation",
+        "proportional structural section showing seismic load distribution"
+      ],
+      "flux_style_tokens": [
+        "Ottoman fortress masonry wall structural elevation blueprint",
+        "thick ashlar stone defensive enclosure cross-section drawing",
+        "seismic-resistant dome proportional diagram with load annotations",
+        "külliye boundary wall plan with gateway arches"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Selimiye_Mosque.JPG?width=900",
+        "title": "Selimiye Camii — yapısal dayanıklılık ve orantı, Edirne",
+        "attribution": "Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque.JPG"
+      },
+      "industrial_evolution": {
+        "master_name": "Eugène Viollet-le-Duc",
+        "era": "19. yüzyıl",
+        "contribution": "Sinan'ın taşın yapısal mantığını görünür kılma ve koruma fikri, Viollet-le-Duc'un yapısal rasyonalizm kuramında ve tarihi yapıların demir pekiştirmeyle restorasyonunda yeniden çerçevelendi; malzemenin dürüstlüğü modern mimari teorisinin temel ilkesi oldu.",
+        "flux_style_tokens": [
+          "structural rationalist architectural analytical diagram",
+          "medieval fortress restoration engineering blueprint with iron reinforcement",
+          "Gothic rib vault force-line analytical section drawing"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viollet-le-Duc_-_Dictionnaire_raisonne_de_l%27architecture_francaise_-_Construction.jpg?width=900",
+          "title": "Viollet-le-Duc, Dictionnaire raisonné de l'architecture, 1854–1868",
+          "attribution": "Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Viollet-le-Duc_-_Dictionnaire_raisonne_de_l%27architecture_francaise_-_Construction.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millau_viaduct_-_OverhangingMast.jpg?width=900",
+          "title": "Millau Viadüktü — Taşıyıcı Direnç Mimarisinin Çağdaş Yapı Formu, 2004",
+          "attribution": "Stefan-Xp · CC BY-SA 3.0 · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Millau_viaduct_-_OverhangingMast.jpg"
+        }
+      }
+    },
+    "flight": {
+      "key_artifacts": [
+        "Selimiye Camii dört ince minaresi (yükseklik ve incelik oranı rekoru)",
+        "Süleymaniye minarelerinin piramidal silüet yerleşimi",
+        "Kubbe kasnak pencere dizisi (ışığın düşey akışı)",
+        "Şehzade Camii minare gövdesi ve şerefesi",
+        "İstanbul Boğazı'ndan görünen külliye silüet etkisi"
+      ],
+      "visual_motifs": [
+        "slender minaret needle silhouette rising against open sky",
+        "dome crown with oculus and descending light shaft to interior",
+        "stacked dome-and-minaret vertical rhythm skyline profile",
+        "cylindrical minaret shaft with cantilevered gallery (şerefe) detail"
+      ],
+      "flux_style_tokens": [
+        "Ottoman slender minaret spire technical elevation drawing",
+        "dome oculus light shaft vertical section diagram",
+        "mosque skyline vertical rhythm silhouette study",
+        "cylindrical minaret cross-section structural detail blueprint"
+      ],
+      "reference_image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Selimiye_Mosque.JPG?width=900",
+        "title": "Selimiye Camii dört minaresi ve kubbesi — dikey ritim, Edirne",
+        "attribution": "Public Domain · Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque.JPG"
+      },
+      "industrial_evolution": {
+        "master_name": "Gustave Eiffel",
+        "era": "19. yüzyıl",
+        "contribution": "Sinan'ın minarede somutlaşan düşey ritim ve strüktürel zarafet fikri, Eiffel'in demir kafes kule tasarımında endüstriyel malzemeyle yeniden kuruldu; yükseklik artık taşın değil, hesaplanmış demir iskeletin ifadesine dönüştü.",
+        "flux_style_tokens": [
+          "Eiffel Tower wrought-iron lattice structural elevation blueprint",
+          "19th-century iron tower engineering cross-section diagram",
+          "riveted iron girder assembly technical drawing with dimensions"
+        ],
+        "reference_image": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eiffel_Tower_1888-12-26.jpg?width=900",
+          "title": "Eiffel Kulesi inşaat aşaması, 26 Aralık 1888",
+          "attribution": "Public Domain · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_1888-12-26.jpg"
+        },
+        "contemporary_reference": {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa_and_Fountain.jpg?width=900",
+          "title": "Burj Khalifa — Minare Prensibinin Çağdaş Dikey Formu, Dubai 2010",
+          "attribution": "Donaldytong · CC BY-SA 3.0 · Wikimedia Commons",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_and_Fountain.jpg"
+        }
+      }
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mimar_Sinan",
+    "https://en.wikipedia.org/wiki/Selimiye_Mosque",
+    "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque",
+    "https://en.wikipedia.org/wiki/%C5%9Eehzade_Mosque",
+    "https://en.wikipedia.org/wiki/K%C3%BClliye",
+    "https://en.wikipedia.org/wiki/K%C4%B1rk%C3%A7e%C5%9Fme"
+  ]
+}

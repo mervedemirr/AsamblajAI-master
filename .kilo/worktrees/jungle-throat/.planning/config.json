@@ -1,0 +1,90 @@
+{
+  "projectName": "Synthetic Master: Evolution Engine",
+  "description": "Conceptual art system analyzing master artists' thinking principles and their evolution in AI age",
+  "hackathon": "ÜretJAM 2026",
+  "duration": "48-hour sprint",
+  "teamSize": "solo",
+  "stack": {
+    "frontend": "Next.js 14 + Tailwind CSS",
+    "backend": "Next.js API routes",
+    "llm": ["Gemini API (primary)", "Groq (fallback)"],
+    "imageGeneration": ["Hugging Face FLUX.1-schnell (primary)", "Replicate (fallback)"],
+    "storage": "localStorage + JSON",
+    "deployment": "Vercel"
+  },
+  "constraints": {
+    "noAuth": true,
+    "noDatabase": true,
+    "noAdmin": true,
+    "noRedis": true,
+    "noSentry": true,
+    "maxDependencies": "minimal only",
+    "fallbackRequired": "all APIs must have mock data"
+  },
+  "scope": {
+    "masters": ["Leonardo da Vinci"],
+    "domains": ["flight", "defense", "city", "anatomy", "water"],
+    "agentSteps": 5,
+    "outputFormat": "JSON + triptych visual + manifesto + critique"
+  },
+  "priorities": {
+    "conceptualClarity": "high",
+    "technicalCompletion": "high",
+    "visualPolish": "medium",
+    "performanceOptimization": "low",
+    "databasePersistence": "not needed"
+  },
+  "demoSafety": {
+    "requireMockFallbacks": true,
+    "requireEndToEndTest": true,
+    "requireZeroBreakingErrors": true,
+    "allowAPIFailures": true,
+    "preventBlankScreens": true
+  },
+  "workflow": {
+    "phases": 5,
+    "timePerPhase": {
+      "phase1": "2 hours (setup)",
+      "phase2": "4 hours (types + APIs)",
+      "phase3": "4 hours (UI + orchestration)",
+      "phase4": "4 hours (visual generation)",
+      "phase5": "remaining (testing + deployment)"
+    },
+    "gates": [
+      "Phase 1: Landing + studio pages render",
+      "Phase 2: All API routes return correct JSON",
+      "Phase 3: Pipeline UI orchestrates 5 steps end-to-end",
+      "Phase 4: At least 1 triptych image generated",
+      "Phase 5: Live demo on Vercel with all fallbacks tested"
+    ]
+  },
+  "allowedTools": [
+    "TypeScript",
+    "npm",
+    "git",
+    "Vercel CLI",
+    "Gemini API",
+    "Groq API",
+    "Hugging Face API",
+    "Replicate API"
+  ],
+  "successMetrics": {
+    "landingPageLoads": "required",
+    "domainSelectorWorks": "required",
+    "allFiveStepsExecute": "required",
+    "finalArtifactDisplays": "required",
+    "noConsoleErrors": "required",
+    "apiFallbacksWork": "required",
+    "conceptualNarrativeClear": "required"
+  },
+  "documentation": {
+    "claude_md": "Project vision + MVP spec (already written)",
+    "readme": "Installation + usage instructions (Phase 5)",
+    "pitch": "2-3 minute jury presentation (Phase 5)",
+    "github": "Clean commit history, no secrets"
+  },
+  "preGeneratedAssets": {
+    "fallbackImages": 3,
+    "mockResponses": "all 5 agents"
+  }
+}
